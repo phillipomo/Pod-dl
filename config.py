@@ -1,0 +1,9 @@
+SPOTIFY_CLIENT_ID = ""
+SPOTIFY_CLIENT_SECRET = ""
+
+OUTPUT_DIR = "."
+PREFERRED_FORMAT = "mp3"
+BITRATE = "320k"
+
+USE_PIPED = False
+PIPED_INSTANCE = "https://piped.video"
